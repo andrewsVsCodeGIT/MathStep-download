@@ -6,7 +6,10 @@ confermare, la risolve **mostrando e spiegando ogni passaggio** e verifica il ri
 
 - **Algebra:** espressioni (sviluppa, scomponi, semplifica, calcola), equazioni di primo,
   secondo grado e superiore, fratte, irrazionali, con valore assoluto, esponenziali,
-  logaritmiche, goniometriche, letterali; disequazioni; sistemi lineari.
+  logaritmiche, goniometriche, letterali; sistemi lineari.
+- **Numeri complessi** (dalla 1.1): calcoli con *i*, equazioni in *z* con coniugato,
+  modulo, parte reale e immaginaria, risolte con *z = x + iy*; le infinite soluzioni come
+  rette e circonferenze del piano di Gauss.
 - **Analisi:** limiti (forme indeterminate, limiti notevoli, De L'Hôpital), derivate,
   integrali indefiniti, definiti e impropri, **studio di funzione** con il grafico.
 - **«Controlla la tua risposta»:** scrivi il tuo risultato e MathStep ti dice se è giusto.
@@ -82,7 +85,7 @@ Informativa sulla privacy: [PRIVACY.md](PRIVACY.md).
 
 ## English
 **MathStep** solves school and university maths step by step, with an explanation for
-every step and a check of the result: expressions, equations, inequalities, systems,
+every step and a check of the result: expressions, equations (complex numbers too), systems,
 limits, derivatives, integrals and function analysis. It reads formulas from photos and
 images, works offline and without an account. The app is in Italian.
 
