@@ -10,6 +10,12 @@ confermare, la risolve **mostrando e spiegando ogni passaggio** e verifica il ri
 - **Numeri complessi** (dalla 1.1): calcoli con *i*, equazioni in *z* con coniugato,
   modulo, parte reale e immaginaria, risolte con *z = x + iy*; le infinite soluzioni come
   rette e circonferenze del piano di Gauss.
+- **Disequazioni** (dalla 1.2): di ogni tipo in una incognita (fratte, irrazionali, con valore
+  assoluto, esponenziali, logaritmiche, goniometriche), doppie, sistemi con lo schema delle
+  soluzioni, letterali; in due incognite con la **regione del piano disegnata**.
+- **Equazione di Schrödinger** (dalla 1.2): separazione delle variabili e soluzioni esatte
+  verificate per particella libera, buca infinita, oscillatore armonico, gradino, barriera
+  e atomo di idrogeno.
 - **Analisi:** limiti (forme indeterminate, limiti notevoli, De L'Hôpital), derivate,
   integrali indefiniti, definiti e impropri, **studio di funzione** con il grafico.
 - **«Controlla la tua risposta»:** scrivi il tuo risultato e MathStep ti dice se è giusto.
@@ -85,8 +91,9 @@ Informativa sulla privacy: [PRIVACY.md](PRIVACY.md).
 
 ## English
 **MathStep** solves school and university maths step by step, with an explanation for
-every step and a check of the result: expressions, equations (complex numbers too), systems,
-limits, derivatives, integrals and function analysis. It reads formulas from photos and
+every step and a check of the result: expressions, equations (complex numbers too),
+inequalities (with the region drawn in the plane), systems, limits, derivatives, integrals,
+function analysis and the Schrödinger equation. It reads formulas from photos and
 images, works offline and without an account. The app is in Italian.
 
 Downloads: [Windows installer](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-Setup.exe) ·
