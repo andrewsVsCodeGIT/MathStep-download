@@ -5,7 +5,7 @@
 **Matematica passo per passo** per gli studenti delle superiori e dell'università.
 Scrivi una formula, oppure fotografala o importala da un'immagine. MathStep la fa
 confermare, la risolve **mostrando e spiegando ogni passaggio** e verifica il risultato.
-In **italiano** e, dalla 1.3, anche in **inglese**.
+In **italiano** e in **inglese**.
 
 - **Algebra:** espressioni, radicali e logaritmi da semplificare; equazioni di ogni grado,
   fratte, irrazionali, con valore assoluto, esponenziali, logaritmiche, goniometriche,
@@ -22,24 +22,28 @@ In **italiano** e, dalla 1.3, anche in **inglese**.
   ragionamenti, diagrammi di Venn, quantificatori, dimostrazioni per **induzione**.
 - **Fisica quantistica:** equazione di **Schrödinger** ed equazione di **Dirac**, con le
   soluzioni verificate.
+- **Soluzioni che si muovono:** vedi quale termine passa dall'altra parte e quali si annullano.
+  Puoi provare prima tu, con un indizio alla volta, oppure ascoltare la spiegazione a voce.
+- **Grafici da toccare:** sposti i numeri dell'equazione e vedi cambiare la curva e il risultato.
+- **Esercizi sempre nuovi:** 49 tipi su tre livelli, con un percorso in cui non si perde mai niente.
 - **«Controlla la tua risposta»:** scrivi il tuo risultato e MathStep ti dice se è giusto.
-- **249 schede di teoria** collegate ai passaggi, con la ricerca.
+- **249 schede di teoria** collegate ai passaggi, con la ricerca; 75 hanno una figura da muovere.
 - **Formule dalle immagini:** foto (Android), immagine o appunti (Windows e Linux), anche più
   formule nella stessa immagine. La formula letta va sempre confermata prima del calcolo.
-- **Un passaggio alla volta**, avanti e indietro, grafici che si spostano e si ingrandiscono,
-  presentazione per la LIM, cronologia con le soluzioni salvate, tastiera matematica, formule
-  lette dal lettore di schermo, testo grande.
+- **Formule scritte in caselle**, come si vedono sul libro, con «Annulla» e «Ripeti»; un passaggio
+  alla volta, presentazione per la LIM, cronologia con le soluzioni salvate, formule lette dal
+  lettore di schermo, testo e formule grandi, sei atmosfere fra cui scegliere.
 
-Funziona **senza Internet** e **senza account**: formule, immagini e cronologia restano
-sul dispositivo. Gratis, senza pubblicità.
+Funziona **senza Internet** e **senza account**: formule, immagini, cronologia e percorso
+restano sul dispositivo. Gratis, senza pubblicità.
 
 ## ⬇️ Scarica
 
 | | Download diretto (ultima versione) | Note |
 |---|---|---|
-| **Windows** 10 / 11 (64 bit) | **[MathStep-Setup.exe](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-Setup.exe)** | installer, ~70 MB |
-| **Android** 7.0 o successivo (64 bit) | **[MathStep.apk](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep.apk)** | ~119 MB |
-| **Linux** 64 bit (Ubuntu 22.04+, Debian 12+) | **[MathStep-amd64.deb](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-amd64.deb)** | ~84 MB |
+| **Windows** 10 / 11 (64 bit) | **[MathStep-Setup.exe](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-Setup.exe)** | installer, ~71 MB |
+| **Android** 7.0 o successivo (64 bit) | **[MathStep.apk](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep.apk)** | ~129 MB |
+| **Linux** 64 bit (Ubuntu 22.04+, Debian 12+) | **[MathStep-amd64.deb](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-amd64.deb)** | ~85 MB |
 
 Note di versione e versioni precedenti: **[Releases](../../releases)**.
 
@@ -52,8 +56,8 @@ Questo repository contiene solo i file da scaricare e la documentazione: il codi
 3. Scegli se installare **solo per te** (senza diritti di amministratore) o **per tutti gli utenti**.
 
 Per aggiornare esegui il nuovo `MathStep-Setup.exe`: cronologia e impostazioni restano.
-Disinstallando, MathStep chiede se cancellare anche i dati: cronologia, impostazioni e, se
-l'hai scaricato, il modello per la scrittura a mano.
+Disinstallando, MathStep chiede se cancellare anche i dati: cronologia, percorso degli esercizi,
+impostazioni e, se l'hai scaricato, il modello per la scrittura a mano.
 
 ## Android
 1. Scarica `MathStep.apk` sul telefono e aprilo (da Download, File o Drive).
@@ -63,8 +67,8 @@ l'hai scaricato, il modello per la scrittura a mano.
 4. Il primo avvio richiede qualche secondo in più: l'app prepara il motore matematico.
 
 Il nuovo APK si installa sopra la versione precedente e la cronologia resta.
-⚠️ Disinstallando l'app la cronologia viene cancellata. Non finisce nemmeno nei backup del
-telefono, per scelta: le formule restano sul dispositivo.
+⚠️ Disinstallando l'app la cronologia e il percorso vengono cancellati. Non finiscono nemmeno nei
+backup del telefono, per scelta: restano sul dispositivo.
 
 L'APK è per i telefoni a 64 bit, cioè quasi tutti quelli dal 2017 in poi.
 
@@ -98,6 +102,7 @@ L'APK è firmato sempre con la stessa chiave. Impronta SHA-256 del certificato:
 - La **scrittura a mano** viene riconosciuta solo in parte, soprattutto sul telefono. Le formule
   stampate o scritte in modo ordinato vanno molto meglio.
 - Le traduzioni in inglese non sono state riviste da una persona madrelingua.
+- Vibrazione, suoni e fluidità delle animazioni non sono stati provati su un telefono vero.
 - Nessun aggiornamento automatico: le versioni nuove si scaricano da qui. Nelle Impostazioni si
   può accendere un avviso.
 
@@ -110,7 +115,7 @@ Informativa sulla privacy: [PRIVACY.md](PRIVACY.md).
 
 **Step-by-step maths** for high school and university students. Type a formula, photograph it or
 import it from an image. MathStep asks you to confirm it, solves it **showing and explaining
-every step**, and checks the result. In **English** (from 1.3) and **Italian**.
+every step**, and checks the result. In **English** and **Italian**.
 
 - **Algebra:** expressions, radicals and logarithms; equations of every kind, with parameters
   and in two unknowns; linear systems (substitution, elimination, Cramer, Gauss) and nonlinear
@@ -120,22 +125,27 @@ every step**, and checks the result. In **English** (from 1.3) and **Italian**.
 - **Calculus:** limits, derivatives, integrals, sums and series, **function analysis** with graphs.
 - **Logic and sets:** truth tables, Karnaugh maps, Venn diagrams, quantifiers, **induction**.
 - **Quantum physics:** the Schrödinger and Dirac equations, with verified solutions.
-- **"Check your answer"**, 249 theory cards, one step at a time, screen reader support.
+- **Solutions that move:** see which term changes side and which ones cancel out. Try first, with one
+  hint at a time, or listen to the spoken explanation.
+- **Graphs you can touch:** move the numbers of an equation and watch the curve and the result change.
+- **Endless practice:** 49 kinds of exercises on three levels, with a path where you never lose progress.
+- **"Check your answer"**, 249 theory cards (75 with a figure to move), formulas typed in boxes, six
+  themes, screen reader support.
 - **Formulas from images:** photos on Android, images or the clipboard on Windows and Linux.
 
 It works **offline** and **without an account**. Free, with no ads.
 
 | | Direct download (latest version) | Notes |
 |---|---|---|
-| **Windows** 10 / 11 (64-bit) | **[MathStep-Setup.exe](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-Setup.exe)** | installer, ~70 MB. If SmartScreen warns you, click **More info → Run anyway** |
-| **Android** 7.0 or later (64-bit) | **[MathStep.apk](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep.apk)** | ~119 MB. Allow installing from **unknown sources** |
-| **Linux** 64-bit (Ubuntu 22.04+, Debian 12+) | **[MathStep-amd64.deb](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-amd64.deb)** | ~84 MB. `sudo apt install ./MathStep-amd64.deb` |
+| **Windows** 10 / 11 (64-bit) | **[MathStep-Setup.exe](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-Setup.exe)** | installer, ~71 MB. If SmartScreen warns you, click **More info → Run anyway** |
+| **Android** 7.0 or later (64-bit) | **[MathStep.apk](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep.apk)** | ~129 MB. Allow installing from **unknown sources** |
+| **Linux** 64-bit (Ubuntu 22.04+, Debian 12+) | **[MathStep-amd64.deb](https://github.com/andrewsVsCodeGIT/MathStep-download/releases/latest/download/MathStep-amd64.deb)** | ~85 MB. `sudo apt install ./MathStep-amd64.deb` |
 
 The packages are not signed by a recognised authority, which is why Windows and Android show a
 warning. New versions install over the old one and keep your history.
 
 Known limits: handwriting is only partly recognised (on a PC you can download a better model in
-**Settings → Enhanced recognition**), and the English translation has not been reviewed by a
-native speaker.
+**Settings → Enhanced recognition**), the English translation has not been reviewed by a native
+speaker, and vibration, sounds and smooth animations have not been tested on a real phone.
 
 Privacy: [PRIVACY.md](PRIVACY.md#mathstep-privacy-policy).

@@ -12,7 +12,13 @@ MathStep non raccoglie dati personali e non usa account, pubblicità o statistic
   dispositivo. Si cancella dalle Impostazioni, o disinstallando l'app: su Windows
   il disinstallatore chiede se cancellarla. Su Android non entra nei backup del telefono
   né nel trasferimento a un altro telefono.
+- **Percorso degli esercizi** (dalla 1.4). I livelli raggiunti, le date degli esercizi, il giro
+  lasciato a metà e le figure di teoria già fatte si salvano solo sul dispositivo. Si azzera dalle
+  Impostazioni, o disinstallando l'app, come la cronologia. Nemmeno questo entra nei backup del
+  telefono.
 - **Impostazioni.** Restano sul dispositivo.
+- **Lezione a voce** (dalla 1.4). La legge una voce già installata nel sistema. Su Android MathStep
+  usa solo voci che funzionano senza rete: se non ce ne sono, la lezione resta con i sottotitoli.
 
 ## Quando l'app usa la rete
 Solo in questi casi, e sempre per una tua scelta:
@@ -48,7 +54,7 @@ leggere le formule nelle immagini, è spenta.
 Per domande sull'informativa apri una segnalazione nella pagina
 [Issues](../../issues) di questo repository.
 
-Ultimo aggiornamento: dicembre 2026.
+Ultimo aggiornamento: gennaio 2027.
 
 ---
 
@@ -64,7 +70,13 @@ MathStep collects no personal data and has no accounts, ads or usage statistics.
   You can delete it in Settings, or by uninstalling the app: on Windows the uninstaller asks
   whether to delete it. On Android it is excluded from phone backups and from transfers to
   another phone.
+- **Practice path** (from 1.4). The levels you reached, the exercise dates, the round you left
+  unfinished and the theory figures you completed are saved only on the device. You can reset it
+  in Settings, or by uninstalling the app, like the history. It is excluded from phone backups
+  too.
 - **Settings.** They stay on the device.
+- **Spoken lesson** (from 1.4). It is read by a voice already installed on your system. On Android
+  MathStep uses only voices that work offline: if there are none, the lesson keeps its subtitles.
 
 ## When the app uses the network
 Only in these cases, and always because you chose to:
@@ -101,4 +113,4 @@ formulas from images, is turned off.
 For questions about this policy, open an issue on the [Issues](../../issues) page of this
 repository.
 
-Last updated: December 2026.
+Last updated: January 2027.
